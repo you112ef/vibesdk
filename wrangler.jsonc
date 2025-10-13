@@ -127,17 +127,17 @@
             "tag": "v2"
         }
 	],
-	"routes": [
-        {
-            "pattern": "build.cloudflare.dev",
-            "custom_domain": true
-        },
-        {
-            "pattern": "*build.cloudflare.dev/*",
-            "custom_domain": false,
-            "zone_id": "f14aecaf571802180f79dcba9a8d34c3"
-        }
-    ],
+	// "routes": [
+    //     {
+    //         "pattern": "build.cloudflare.dev",
+    //         "custom_domain": true
+    //     },
+    //     {
+    //         "pattern": "*build.cloudflare.dev/*",
+    //         "custom_domain": false,
+    //         "zone_id": "f14aecaf571802180f79dcba9a8d34c3"
+    //     }
+    // ],
 	"vars": {
         "TEMPLATES_REPOSITORY": "https://github.com/cloudflare/vibesdk-templates",
         "ALLOWED_EMAIL": "",
