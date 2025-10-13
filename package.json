@@ -158,5 +158,8 @@
 	},
 	"overrides": {
 		"vite": "npm:rolldown-vite@latest"
+	},
+	"resolutions": {
+		"vite": "npm:rolldown-vite@latest"
 	}
 }
